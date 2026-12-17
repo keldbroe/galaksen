@@ -165,7 +165,7 @@ function frame(now){
  const cr2=64*zoom*pulse;g.scale(cr2/cr,cr2/cr);g.fillStyle=CGH;
  g.beginPath();g.arc(0,0,1,0,6.2832);g.fill();g.restore();
 
- // bølge-ronglar
+ // bølge-ringe
  for(let k=0;k<MAXW;k++){const age=spinT-wvT[k];
   if(wvT[k]>=0&&age>=0&&age<1.6){const a=1-age/1.6,rad=age*520;
    g.globalAlpha=a*.8;g.strokeStyle='#9cf';g.lineWidth=2;g.beginPath();g.arc(wvX[k],wvY[k],rad,0,6.283);g.stroke();
